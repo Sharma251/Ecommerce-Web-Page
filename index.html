@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Product Page</title>
+    <link rel="stylesheet" href="ecommerceStyle.css" />
+</head>
+<body>
+    <div class="container">
+    <div class="product-gallery">
+      <img src="images/image.jpg" alt="Main Product Image" class="main-image" id="mainImage" />
+      <div class="thumbnail-row">
+  <img src="images/image1.jpg"
+       onclick="changeProduct(this)"
+       data-title="Natural Everyday Look"
+       data-price="₹799"
+       data-description="Perfect for daily wear, this lightweight lipstick adds a soft tint while keeping your lips hydrated. Enriched with natural oils for a smooth, effortless finish." />
+
+  <img src="images/image2.jpg"
+       onclick="changeProduct(this)"
+       data-title="Bold Matte Finish"
+       data-price="₹1,199"
+       data-description="Make a statement with our bold matte lipstick. Delivers intense color payoff with a velvety texture that stays put from day to night — no smudging, no fading." />
+
+  <img src="images/image3.jpg"
+       onclick="changeProduct(this)"
+       data-title="Long-Lasting Liquid Lipstick"
+       data-price="₹560"
+       data-description="Turn heads with our highly pigmented liquid lipstick. Dries down to a comfortable matte finish and stays vibrant through meals, meetings, and more." />
+</div>
+    </div>
+
+    <div class="product-details">
+        <h1 id="productTitle">Lipsticks</h1>
+        <p class="price" id="productPrice">₹560</p>
+        <p class="description" id="productDescription">
+            A beauty essential that won’t break the bank! This lipstick offers a smooth matte finish to keep you looking fresh all day.
+        </p>
+
+        <div class="quantity">
+            <label for="qty">Quantity:</label>
+            <input type="number" id="qty" min="1" value="1" />
+        </div>
+
+        <button onclick="addToCart()">Add to Cart</button>
+        <p id="cartMessage" class="message"></p>
+    </div>
+
+  </div>
+
+  <script src="ecommerceF.js"></script>
+</body>
+</html>
